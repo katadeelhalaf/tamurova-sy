@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>تاموروفا للإنشاءات والهندسة | حلول سكنية واستثمارية للسوق السوري</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="تاموروفا للإنشاءات والهندسة - شركة تركية بخبرة منذ عام 2010 في قطاع البناء والمشاريع السكنية والاستثمارية، تقدم حلولاً مخصصة للعملاء السوريين والعرب." />
+
+  <!-- Bootstrap RTL -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- خط عربي -->
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="loader"></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+      <img class="logo" src="https://www.tamurova.com.tr/wp-content/uploads/2025/01/tamurovalogo.png" alt="logo">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#hero" data-i18n="nav_home">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav_about">من نحن</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services" data-i18n="nav_services">خدماتنا</a></li>
+        <li class="nav-item"><a class="nav-link" href="#process" data-i18n="nav_process">خطوات العمل</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="nav_projects">مشاريع مختارة</a></li>
+        <li class="nav-item"><a class="nav-link" href="#syrian" data-i18n="nav_syrian">للعملاء السوريين</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav_contact">اتصل بنا</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <div class="dropdown">
+          <button class="btn btn-sm btn-lang-toggle dropdown-toggle" type="button" id="langToggleBtn" data-bs-toggle="dropdown">
+            <i class="bi bi-translate"></i>
+            <span id="currentLangLabel">العربية</span>
+          </button>
+          <div class="dropdown-menu dropdown-menu-end lang-menu" aria-labelledby="langToggleBtn">
+            <button type="button" class="lang-option active" data-lang="ar">العربية (AR)</button>
+            <button type="button" class="lang-option" data-lang="tr">Türkçe (TR)</button>
+            <button type="button" class="lang-option" data-lang="en">English (EN)</button>
+          </div>
+        </div>
+        <div class="d-flex gap-2 ">
+          <a href="#contact" class="btn btn-outline-light btn-sm btn-nav orangfnt" data-i18n="nav_cta_contact">تواصل الآن</a>
+          <a href="https://wa.me/905457623576" target="_blank" class="btn btn-warning btn-sm btn-nav orangbg" data-i18n-html="nav_cta_whatsapp">
+            <i class="bi bi-whatsapp"></i> واتساب
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="hero" class="hero">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="https://www.pexels.com/download/video/18005655/" type="video/mp4" />
+  </video>
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <div class="hero-badge" data-i18n="hero_badge">
+          شركة تركية بخبرة تتجاوز 15 عاماً في قطاع الإنشاءات
+        </div>
+        <h1 class="hero-title" data-i18n-html="hero_title">
+          نخطط، نبني ونسلّم<br />
+          <span>مساحات سكنية واستثمارية</span> تلائم السوق السوري.
+        </h1>
+        <p class="hero-text" data-i18n="hero_text">
+          تاموروفا للإنشاءات والهندسة تعمل منذ عام 2010 في قطاع البناء والميمار في تركيا،
+          وتقدّم الآن حلولاً سكنية واستثمارية مخصصة للعملاء السوريين والعرب:
+          مشاريع جاهزة.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#syrian" class="btn btn-primary-soft btn-lg" data-i18n="hero_cta_main">
+            حلول خاصة للسوريين
+          </a>
+          <a href="#projects" class="btn btn-outline-light btn-lg btn-outline-light-rounded" data-i18n="hero_cta_secondary">
+            استعرض المشاريع
+          </a>
+        </div>
+
+        <div class="hero-highlight-box">
+          <i class="bi bi-check-circle"></i>
+          <div>
+            <h6 class="mb-1" data-i18n="hero_highlight_title">متابعة عن بعد بكل شفافية</h6>
+            <p class="mb-0" data-i18n="hero_highlight_text">
+              تقارير دورية، صور وفيديوهات من موقع المشروع، وعقود واضحة مع فريق عربي–تركي
+              يشرح لك كل التفاصيل القانونية والهندسية.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="15">0</div>
+            <div class="hero-stat-label" data-i18n="hero_stat1_label">+ سنة خبرة في قطاع الإنشاء</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="30">0</div>
+            <div class="hero-stat-label" data-i18n="hero_stat2_label">+ مشروع سكني وتجاري منجز</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="5">0</div>
+            <div class="hero-stat-label" data-i18n="hero_stat3_label">+ مدن تركية تمت فيها مشاريعنا</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="hero-card tilt-card">
+          <span class="hero-pill" data-i18n-html="hero_card_badge">
+            <i class="bi bi-geo-alt"></i> قونيا – تركيا
+          </span>
+
+          <h5 data-i18n="hero_card_title">استشارة مجانية للعملاء في سوريا والدول العربية</h5>
+          <p class="mb-3" data-i18n="hero_card_text">
+            املأ بياناتك وسيتواصل معك فريقنا باللغة العربية لشرح الفرص المتاحة،
+            من الشقق الجاهزة إلى الفلل والمشاريع قيد الإنشاء.
+          </p>
+          <ul class="about-list mb-2">
+            <li>
+              <i class="bi bi-shield-check"></i>
+              <span data-i18n="hero_card_li1">عقود موثّقة ضمن القوانين التركية.</span>
+            </li>
+            <li>
+              <i class="bi bi-person-video3"></i>
+              <span data-i18n="hero_card_li2">معاينات أونلاين للمشاريع والمخططات.</span>
+            </li>
+            <li>
+              <i class="bi bi-cash-coin"></i>
+              <span data-i18n="hero_card_li3">خيارات دفع مرنة حسب المشروع.</span>
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-warning w-100 mt-2 fw-bold" data-i18n="hero_card_button">
+            احجز مكالمة تعريفية الآن
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section-wrapper section-construction-light">
+  <div class="container section-inner">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="about-badge">
+          <i class="bi bi-mortarboard"></i>
+          <span data-i18n="about_label">خبرة هندسية وميمارية منذ 2010</span>
+        </div>
+        <h2 class="section-title mt-2" data-i18n="about_title">من نحن – تاموروفا للإنشاءات والهندسة</h2>
+        <p class="section-subtitle" data-i18n="about_subtitle">
+          تعمل تاموروفا في قطاع الإنشاء والميمار في تركيا منذ عام 2010،
+          مع تركيز على الجمع بين الجودة الإنشائية، التصميم المعماري الأنيق
+          والقيمة الاستثمارية العالية للمشاريع السكنية والتجارية.
+        </p>
+        <p class="text-gray-300" data-i18n="about_paragraph">
+          فريقنا الهندسي يخطط لكل مشروع من الصفر: من اختيار الأرض وتصميم المخططات،
+          مروراً بمرحلة الإنشاء وضبط الجودة، وحتى تسليم المشروع بصورة تليق بثقة عملائنا
+          وشركائنا داخل تركيا وخارجها.
+        </p>
+        <div class="about-box tilt-card">
+          <h6 class="fw-bold mb-2" data-i18n="about_box_title">ما الذي يميز تاموروفا؟</h6>
+          <ul class="about-list">
+            <li>
+              <i class="bi bi-buildings-fill"></i>
+              <span data-i18n="about_li1">مشاريع سكنية ومجمعات بخدمات متكاملة في مواقع استراتيجية.</span>
+            </li>
+            <li>
+              <i class="bi bi-diagram-3"></i>
+              <span data-i18n="about_li2">إدارة هندسية دقيقة من مرحلة الدراسة إلى التسليم.</span>
+            </li>
+            <li>
+              <i class="bi bi-globe2"></i>
+              <span data-i18n="about_li3">فريق يجيد التركية والعربية لتسهيل التواصل مع المستثمرين العرب.</span>
+            </li>
+            <li>
+              <i class="bi bi-leaf"></i>
+              <span data-i18n="about_li4">اهتمام بالحلول المستدامة وراحة العائلة على المدى الطويل.</span>
+            </li>
+          </ul>
+          <div class="about-tag-row">
+            <span class="about-tag" data-i18n-html="about_tag1">
+              <i class="bi bi-check-circle"></i> جودة إنشائية
+            </span>
+            <span class="about-tag" data-i18n-html="about_tag2">
+              <i class="bi bi-check-circle"></i> تصميم عصري
+            </span>
+            <span class="about-tag" data-i18n-html="about_tag3">
+              <i class="bi bi-check-circle"></i> ثقة واستمرارية
+            </span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="position-relative">
+          <div class="glass-card tilt-card p-2 mb-3">
+            <img src="https://www.tamurova.com.tr/wp-content/uploads/2023/04/pointing-sketch-1.jpg" class="img-fluid rounded-4 eng" alt="فريق تاموروفا الهندسي" loading="lazy" />
+          </div>
+          <div class="glass-soft p-3 d-inline-flex align-items-center gap-3">
+            <div>
+              <div class="text-sm text-gray-300 mb-1" data-i18n="about_badge_bottom">من قونيا إلى باقي المدن التركية</div>
+              <div class="fw-bold" data-i18n="about_badge_bottom2">مشاريع مجمّعات، فلل مستقلة، وبنى تحتية</div>
+            </div>
+            <div class="display-6 fw-bold text-warning mb-0 d-none d-md-block">2010+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section-wrapper services-section section-construction-light">
+  <div class="container section-inner">
+    <div class="text-center mb-5 reveal-on-scroll">
+      <div class="section-label" data-i18n="services_label">خدماتنا</div>
+      <h2 class="section-title" data-i18n="services_title">حلول إنشائية وهندسية متكاملة</h2>
+      <p class="section-subtitle mx-auto" data-i18n="services_subtitle">
+        من دراسة الفكرة حتى تسليم المفتاح، تاموروفا تقدّم سلسلة متكاملة من الخدمات:
+        الإنشاءات، الهندسة، والتعهّدات مع إدارة احترافية للمشروع.
+      </p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal-on-scroll">
+        <div class="service-card tilt-card">
+          <div class="service-icon">
+            <i class="bi bi-building"></i>
+          </div>
+          <h5 class="service-title" data-i18n="service1_title">الإنشاءات</h5>
+          <p class="service-text" data-i18n="service1_text">
+            تنفيذ مشاريع سكنية وتجارية بمقاييس عالية للجودة الإنشائية والأمان،
+            مع مراعاة المعايير الهندسية والبلدية في تركيا، من الأساسات حتى التشطيبات النهائية.
+          </p>
+          <span class="service-tag" data-i18n-html="service1_tag">
+            <i class="bi bi-check-circle"></i> مجمعات – فلل – مباني خدمية
+          </span>
+        </div>
+      </div>
+      <div class="col-md-4 reveal-on-scroll">
+        <div class="service-card tilt-card">
+          <div class="service-icon">
+            <i class="bi bi-rulers"></i>
+          </div>
+          <h5 class="service-title" data-i18n="service2_title">الهندسة والتصميم</h5>
+          <p class="service-text" data-i18n="service2_text">
+            إعداد المخططات المعمارية والإنشائية، النماذج ثلاثية الأبعاد،
+            ودراسات الجدوى للمشاريع السكنية والاستثمارية، مع إمكانية التعديل حسب طلب العميل.
+          </p>
+          <span class="service-tag" data-i18n-html="service2_tag">
+            <i class="bi bi-pen"></i> مخططات – 3D – رندرات
+          </span>
+        </div>
+      </div>
+      <div class="col-md-4 reveal-on-scroll">
+        <div class="service-card tilt-card">
+          <div class="service-icon">
+            <i class="bi bi-key"></i>
+          </div>
+          <h5 class="service-title" data-i18n="service3_title">التعهّدات وتسليم المفتاح</h5>
+          <p class="service-text" data-i18n="service3_text">
+            إدارة كاملة للمشروع بنظام تسليم المفتاح: العقود، الجداول الزمنية،
+            ضبط الميزانية، والإشراف على جميع الموردين والمقاولين حتى استلامك مشروعك جاهزاً.
+          </p>
+          <span class="service-tag" data-i18n-html="service3_tag">
+            <i class="bi bi-lightning"></i> إدارة مشروع متكاملة
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS / WORKFLOW -->
+<section id="process" class="section-wrapper process-section section-construction-light">
+  <div class="container section-inner">
+    <div class="text-center mb-5 reveal-on-scroll">
+      <div class="section-label" data-i18n="process_label">خطوات العمل</div>
+      <h2 class="section-title" data-i18n="process_title">كيف نحول فكرتك إلى مشروع جاهز؟</h2>
+      <p class="section-subtitle mx-auto" data-i18n="process_subtitle">
+        مسار عمل واضح وشفاف، من أول مكالمة تعارف حتى تسليم المفتاح والمتابعة بعد التسليم،
+        بما يضمن لك رؤية كاملة لكل خطوة.
+      </p>
+    </div>
+
+    <div class="process-steps">
+      <div class="process-line d-none d-md-block"></div>
+
+      <div class="row g-4">
+        <!-- STEP 1 -->
+        <div class="col-md-6 reveal-on-scroll">
+          <div class="process-card tilt-card">
+            <div class="process-number">1</div>
+            <div class="process-icon">
+              <i class="bi bi-telephone-outbound"></i>
+            </div>
+            <div class="process-title" data-i18n="process1_title">مكالمة تعارف وفهم احتياجك</div>
+            <p class="process-text" data-i18n="process1_text">
+              نبدأ بمكالمة هاتفية أو واتساب للتعرّف على هدفك: سكن عائلي، استثمار، أو مشروع خاص،
+              مع تحديد المدينة والميزانية والتوقعات الأولية.
+            </p>
+            <div class="process-meta">
+              <i class="bi bi-clock-history"></i>
+              <span data-i18n="process1_meta">المدّة المتوقعة: 30–45 دقيقة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="col-md-6 reveal-on-scroll">
+          <div class="process-card tilt-card">
+            <div class="process-number">2</div>
+            <div class="process-icon">
+              <i class="bi bi-diagram-2"></i>
+            </div>
+            <div class="process-title" data-i18n="process2_title">دراسة الخيارات وتقديم العرض</div>
+            <p class="process-text" data-i18n="process2_text">
+              يقوم فريقنا الهندسي بدراسة أنسب المشاريع/الأراضي أو الوحدات الجاهزة، ونرسل لك
+              عروضاً حقيقية مع مخططات، صور، جداول أسعار وخيارات دفع واضحة.
+            </p>
+            <div class="process-meta">
+              <i class="bi bi-file-earmark-text"></i>
+              <span data-i18n="process2_meta">تقرير تفصيلي + استشارة مجانية</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="col-md-6 reveal-on-scroll">
+          <div class="process-card tilt-card">
+            <div class="process-number">3</div>
+            <div class="process-icon">
+              <i class="bi bi-pen"></i>
+            </div>
+            <div class="process-title" data-i18n="process3_title">العقد، الطابو والإجراءات الرسمية</div>
+            <p class="process-text" data-i18n="process3_text">
+              بعد اختيار المشروع المناسب، نبدأ بإجراءات التعاقد ضمن القوانين التركية،
+              بالتعاون مع محامين وشركاء معتمدين عند الحاجة، مع شرح كل بند بالتفصيل.
+            </p>
+            <div class="process-meta">
+              <i class="bi bi-shield-check"></i>
+              <span data-i18n="process3_meta">توثيق قانوني وضمان للحقوق</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="col-md-6 reveal-on-scroll">
+          <div class="process-card tilt-card">
+            <div class="process-number">4</div>
+            <div class="process-icon">
+              <i class="bi bi-building-check"></i>
+            </div>
+            <div class="process-title" data-i18n="process4_title">الإنشاء، التقارير، وتسليم المفتاح</div>
+            <p class="process-text" data-i18n="process4_text">
+              نتابع التنفيذ ميدانياً، ونرسل لك تقارير دورية بالصور والفيديو، حتى تسلّم مشروعك جاهزاً.
+              بعد التسليم، يمكننا مساعدتك في التجهيز أو التأجير حسب الاتفاق.
+            </p>
+            <div class="process-meta">
+              <i class="bi bi-check2-circle"></i>
+              <span data-i18n="process4_meta">تسليم نهائي + متابعة بعد التسليم</span>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- row -->
+    </div> <!-- process-steps -->
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section-wrapper stats-section">
+  <div class="container section-inner">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-5 reveal-on-scroll">
+        <h2 class="section-title" data-i18n="stats_title">أرقام تعكس ثقة عملائنا</h2>
+        <p class="section-subtitle" data-i18n="stats_subtitle">
+          سنوات من العمل المستمر في قطاع الإنشاءات والمشاريع السكنية جعلت من تاموروفا
+          شريكاً موثوقاً للأفراد والمستثمرين في تركيا وخارجها.
+        </p>
+        <ul class="about-list">
+          <li>
+            <i class="bi bi-award"></i>
+            <span data-i18n="stats_li1">التزام صارم بالمواعيد وجودة التنفيذ في كل مرحلة من مراحل المشروع.</span>
+          </li>
+          <li>
+            <i class="bi bi-people"></i>
+            <span data-i18n="stats_li2">عملاء من خلفيات مختلفة: عائلات، مستثمرون أفراد وشركات.</span>
+          </li>
+          <li>
+            <i class="bi bi-file-earmark-text"></i>
+            <span data-i18n="stats_li3">توثيق كامل للعقود والإجراءات بما يتوافق مع الأنظمة التركية.</span>
+          </li>
+        </ul>
+      </div>
+      <div class="col-lg-7 reveal-on-scroll">
+        <div class="stats-card tilt-card">
+          <div class="row text-center">
+            <div class="col-6 col-md-3 stat-item">
+              <div class="stat-number counter" data-count="15">0</div>
+              <div class="stat-label" data-i18n="stat_label1">+ سنة خبرة</div>
+            </div>
+            <div class="col-6 col-md-3 stat-item">
+              <div class="stat-number counter" data-count="30">0</div>
+              <div class="stat-label" data-i18n="stat_label2">+ مشروع منجز</div>
+            </div>
+            <div class="col-6 col-md-3 stat-item">
+              <div class="stat-number counter" data-count="5">0</div>
+              <div class="stat-label" data-i18n="stat_label3">+ مدن تركية</div>
+            </div>
+            <div class="col-6 col-md-3 stat-item">
+              <div class="stat-number counter" data-count="300">0</div>
+              <div class="stat-label" data-i18n="stat_label4">+ وحدة سكنية وخدمية</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section-wrapper section-construction-light">
+  <div class="container section-inner">
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3 reveal-on-scroll">
+      <div>
+        <div class="section-label" data-i18n="projects_label">مشاريع مختارة</div>
+        <h2 class="section-title mb-1" data-i18n="projects_title">نماذج من أعمال تاموروفا</h2>
+        <p class="section-subtitle mb-0" data-i18n="projects_subtitle">
+          مشاريع سكنية واستثمارية في قونيا ومناطق أخرى، تجمع بين التصميم الحديث
+          والجودة الإنشائية العالية.
+        </p>
+      </div>
+      <div class="projects-toolbar">
+        <button class="projects-filter-btn active" data-filter="all" data-i18n="filter_all">الكل</button>
+        <button class="projects-filter-btn" data-filter="residential" data-i18n="filter_residential">سكنية</button>
+        <button class="projects-filter-btn" data-filter="villas" data-i18n="filter_villas">فلل</button>
+        <button class="projects-filter-btn" data-filter="coastal" data-i18n="filter_coastal">ساحلية</button>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Ovapark -->
+      <div class="col-md-4 reveal-on-scroll">
+        <div class="project-card tilt-card" data-category="residential">
+          <img src="https://www.tamurova.com.tr/wp-content/uploads/2023/04/ACTrender_1_1.png" alt="Ovapark Konutları" class="project-image" loading="lazy" />
+          <div class="project-overlay"></div>
+          <div class="project-body">
+            <div class="project-label" data-i18n="ovapark_label">مجمع سكني</div>
+            <h5 class="project-title" data-i18n="ovapark_title">Ovapark Konutları</h5>
+            <div class="project-location"><i class="bi bi-geo-alt"></i> <span data-i18n="ovapark_location">قونيا – تركيا</span></div>
+            <div class="project-badget mb-2" data-i18n-html="ovapark_badge">
+              <i class="bi bi-house-door"></i>
+              شقق عائلية بخدمات متكاملة
+            </div>
+            <a href="#project-ovapark" class="btn btn-sm btn-outline-light" data-i18n="ovapark_button">
+              تفاصيل المشروع
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Çiftlik Villa -->
+      <div class="col-md-4 reveal-on-scroll">
+        <div class="project-card tilt-card" data-category="villas">
+          <img src="https://www.tamurova.com.tr/wp-content/uploads/2023/04/IMG-20190622-WA0055.png" alt="Çiftlik Villa" class="project-image" loading="lazy" />
+          <div class="project-overlay"></div>
+          <div class="project-body">
+            <div class="project-label" data-i18n="cift_label">فلل مستقلة</div>
+            <h5 class="project-title" data-i18n="cift_title">Çiftlik Villa</h5>
+            <div class="project-location"><i class="bi bi-geo-alt"></i> <span data-i18n="cift_location">قونيا – تركيا</span></div>
+            <div class="project-badget mb-2" data-i18n-html="cift_badge">
+              <i class="bi bi-tree"></i>
+              حياة هادئة وسط المساحات الخضراء
+            </div>
+            <a href="#project-ciftlik" class="btn btn-sm btn-outline-light" data-i18n="cift_button">
+              تفاصيل المشروع
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Izmir Yalı -->
+      <div class="col-md-4 reveal-on-scroll">
+        <div class="project-card tilt-card" data-category="coastal">
+          <img src="https://www.tamurova.com.tr/wp-content/uploads/2023/04/IMG-20200921-WA0067.png" alt="İzmir Yalı" class="project-image" loading="lazy" />
+          <div class="project-overlay"></div>
+          <div class="project-body">
+            <div class="project-label" data-i18n="izmir_label">مشروع ساحلي</div>
+            <h5 class="project-title" data-i18n="izmir_title">İzmir Yalı</h5>
+            <div class="project-location"><i class="bi bi-geo-alt"></i> <span data-i18n="izmir_location">إزمير – تركيا</span></div>
+            <div class="project-badget mb-2" data-i18n-html="izmir_badge">
+              <i class="bi bi-water"></i>
+              إطلالات بحرية وموقع استراتيجي
+            </div>
+            <a href="#project-izmir" class="btn btn-sm btn-outline-light" data-i18n="izmir_button">
+              تفاصيل المشروع
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT DETAIL: OVAPARK -->
+<section id="project-ovapark" class="section-wrapper project-detail section-construction-light">
+  <div class="container section-inner">
+    <div class="section-label" data-i18n="ovapark_detail_label">تفاصيل المشروع</div>
+    <h2 class="section-title mb-3" data-i18n="ovapark_detail_title">Ovapark Konutları – مجمع سكني عائلي متكامل</h2>
+
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="project-detail-hero tilt-card">
+          <span class="project-detail-tag mb-2" data-i18n-html="ovapark_detail_tag">
+            <i class="bi bi-building"></i> مجمع شقق سكنية
+          </span>
+          <p class="project-detail-subtitle mb-3" data-i18n="ovapark_detail_subtitle">
+            مجمع سكني حديث في قونيا، يضم شققاً بمساحات مختلفة مصممة للعائلة،
+            مع خدمات مشتركة ومساحات خضراء ومواقف سيارات منظمة.
+          </p>
+          <ul class="project-feature-list">
+            <li><i class="bi bi-check-circle"></i><span data-i18n="ovapark_li1">وحدات سكنية بمساحات متنوعة تناسب العائلة.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="ovapark_li2">مواقف سيارات داخلية وخارجية.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="ovapark_li3">مساحات خضراء ومناطق ألعاب للأطفال.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="ovapark_li4">تشطيبات داخلية بجودة عالية وخيارات مخصصة.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="ovapark_li5">سهولة الوصول إلى الخدمات، المدارس والأسواق.</span></li>
+          </ul>
+          <div class="mt-3 ">
+            <a href="#contact" class="btn btn-warning btn-sm orangbg" data-i18n="ovapark_detail_button">
+              احصل على مخطط وأسعار مفصّلة
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="row g-3 project-gallery">
+          <div class="col-12">
+            <img src="http://www.tamurova.com.tr/wp-content/uploads/2023/05/DJI_0673_1Moment-1024x683.jpg" class="img-fluid" alt="Ovapark Konutları - منظر عام" loading="lazy" />
+          </div>
+          <div class="col-6">
+            <img src="http://www.tamurova.com.tr/wp-content/uploads/2023/05/20200117_101834-1024x683.jpg" class="img-fluid" alt="Ovapark Konutları - من عام" loading="lazy" />
+          </div>
+          <div class="col-6">
+            <img src="http://www.tamurova.com.tr/wp-content/uploads/2023/05/20210619_104213-1024x683.jpg" class="img-fluid" alt="Ovapark Konutları - المساحات الخضراء" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT DETAIL: ÇİFTLİK VILLA -->
+<section id="project-ciftlik" class="section-wrapper project-detail section-construction-light">
+  <div class="container section-inner">
+    <div class="section-label" data-i18n="cift_detail_label">تفاصيل المشروع</div>
+    <h2 class="section-title mb-3" data-i18n="cift_detail_title">Çiftlik Villa – فلل مستقلة بطابع ريفي عصري</h2>
+
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="project-detail-hero tilt-card">
+          <span class="project-detail-tag mb-2" data-i18n-html="cift_detail_tag">
+            <i class="bi bi-tree"></i> فلل مستقلة مع حدائق خاصة
+          </span>
+          <p class="project-detail-subtitle mb-3" data-i18n="cift_detail_subtitle">
+            مشروع فلل يوفر تجربة سكنية هادئة وسط المساحات الخضراء،
+            مع مساحات داخلية واسعة وحديقة لكل فيلا، مثالي للعائلات الباحثة عن الهدوء والخصوصية.
+          </p>
+          <ul class="project-feature-list">
+            <li><i class="bi bi-check-circle"></i><span data-i18n="cift_li1">فلل مستقلة مع حديقة خاصة لكل وحدة.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="cift_li2">تصميم داخلي وخارجي يجمع بين الريفي والعصري.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="cift_li3">إمكانية تخصيص بعض تفاصيل التشطيبات.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="cift_li4">بيئة مناسبة للعائلات مع خصوصية عالية.</span></li>
+          </ul>
+          <div class="mt-3">
+            <a href="#contact" class="btn btn-warning btn-sm orangbg" data-i18n="cift_detail_button">
+              اطلب كتيّب المشروع بالتفصيل
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="row g-3 project-gallery">
+          <div class="col-12">
+            <img src="http://www.tamurova.com.tr/wp-content/uploads/2023/05/20201026_130839.jpg" class="img-fluid" alt="Çiftlik Villa - منظر عام" loading="lazy" />
+          </div>
+          <div class="col-6">
+            <img src="http://www.tamurova.com.tr/wp-content/uploads/2023/05/IMG-20190625-WA0083.jpg" class="img-fluid" alt="Çiftlik Villa - واجهة فيلا" loading="lazy" />
+          </div>
+          <div class="col-6">
+            <img src="http://www.tamurova.com.tr/wp-content/uploads/2023/05/IMG-20190622-WA0057.jpg" class="img-fluid" alt="Çiftlik Villa - الحديقة" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT DETAIL: İZMİR YALI -->
+<section id="project-izmir" class="section-wrapper project-detail section-construction-light">
+  <div class="container section-inner">
+    <div class="section-label" data-i18n="izmir_detail_label">تفاصيل المشروع</div>
+    <h2 class="section-title mb-3" data-i18n="izmir_detail_title">İzmir Yalı – مشروع ساحلي بإطلالات بحرية</h2>
+
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="project-detail-hero tilt-card">
+          <span class="project-detail-tag mb-2" data-i18n-html="izmir_detail_tag">
+            <i class="bi bi-water"></i> شقق بإطلالات بحرية
+          </span>
+          <p class="project-detail-subtitle mb-3" data-i18n="izmir_detail_subtitle">
+            مشروع سكني ساحلي في إزمير، يجمع بين قربه من البحر والمرافق الخدمية،
+            مناسب لمن يبحث عن مسكن دائم أو بيت عطلة واستثمار سياحي في نفس الوقت.
+          </p>
+          <ul class="project-feature-list">
+            <li><i class="bi bi-check-circle"></i><span data-i18n="izmir_li1">إطلالات على البحر أو المساحات المفتوحة.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="izmir_li2">قرب من الكورنيش والخدمات الأساسية.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="izmir_li3">خيارات مناسبة للاستثمار أو السكن.</span></li>
+            <li><i class="bi bi-check-circle"></i><span data-i18n="izmir_li4">تصميم حديث مع شرفات واسعة.</span></li>
+          </ul>
+          <div class="mt-3">
+            <a href="#contact" class="btn btn-warning btn-sm orangbg" data-i18n="izmir_detail_button">
+              تواصل لمعرفة خيارات التملك في المشروع
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="row g-3 project-gallery">
+          <div class="col-12">
+            <img src="http://www.tamurova.com.tr/wp-content/uploads/2023/05/20210726_125212-1024x683.jpg" class="img-fluid" alt="İzmir Yalı - منظر عام" loading="lazy" />
+          </div>
+          <div class="col-6">
+            <img src="http://www.tamurova.com.tr/wp-content/uploads/2023/05/20210726_115543-1024x683.jpg" class="img-fluid" alt="İzmir Yalı - الواجهة" loading="lazy" />
+          </div>
+          <div class="col-6">
+            <img src="http://www.tamurova.com.tr/wp-content/uploads/2023/05/20210726_124148-1024x683.jpg" class="img-fluid" alt="İzmir Yalı - الشرفات والإطلالة" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SYRIAN SECTION -->
+<section id="syrian" class="section-wrapper syrian-section section-construction-light">
+  <div class="container section-inner">
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="section-label" data-i18n="syrian_label">للعملاء السوريين</div>
+        <h2 class="section-title" data-i18n="syrian_title">مسار واضح للتملك أو الاستثمار من سوريا</h2>
+        <p class="section-subtitle" data-i18n="syrian_subtitle">
+          صممنا هذه الصفحة العربية لتكون بوابتك للتواصل المباشر مع فريق تاموروفا،
+          وفهم كل التفاصيل المتعلقة بالتملك أو الاستثمار في تركيا بكل وضوح وشفافية.
+        </p>
+        <div class="syrian-step">
+          <div class="syrian-step-number">1</div>
+          <div>
+            <h6 data-i18n="syrian_step1_title">اتصال أولي أو مكالمة واتساب</h6>
+            <p data-i18n="syrian_step1_text">تتحدث مع مستشار عربي–تركي يشرح لك الخيارات المتاحة حسب ميزانيتك وهدفك (سكني / استثماري).</p>
+          </div>
+        </div>
+        <div class="syrian-step">
+          <div class="syrian-step-number">2</div>
+          <div>
+            <h6 data-i18n="syrian_step2_title">عرض مشاريع وخيارات حقيقية</h6>
+            <p data-i18n="syrian_step2_text">إرسال بروشورات، مخططات، وصور وفيديو لمشاريع مناسبة لك، مع شرح طريقة الدفع والجدول الزمني.</p>
+          </div>
+        </div>
+        <div class="syrian-step">
+          <div class="syrian-step-number">3</div>
+          <div>
+            <h6 data-i18n="syrian_step3_title">زيارة ميدانية أو تخويل موثوق</h6>
+            <p data-i18n="syrian_step3_text">يمكنك زيارة تركيا لمعاينة المشروع، أو تفويض محامٍ/شريك موثوق لإنهاء الإجراءات بالنيابة عنك.</p>
+          </div>
+        </div>
+        <div class="syrian-step">
+          <div class="syrian-step-number">4</div>
+          <div>
+            <h6 data-i18n="syrian_step4_title">متابعة بعد الشراء</h6>
+            <p data-i18n="syrian_step4_text">تقرير دوري عن سير الإنشاء، تسليم المفاتيح، ومساندة في تجهيز الشقة أو إعادة تأجيرها إن رغبت.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 reveal-on-scroll">
+        <div class="syrian-highlight tilt-card">
+          <h6 class="fw-bold mb-2" data-i18n="syrian_why_title">لماذا أتعامل مع تاموروفا تحديداً؟</h6>
+          <p class="mb-2" data-i18n="syrian_why_p1">
+            لأنك تتعامل مباشرة مع شركة إنشائية وتنفيذية، لا مع وسيط فقط. هذا يعني وضوحاً أكبر في المعلومات، وعقوداً مباشرة،
+            وأسعاراً مبنية على الواقع التنفيذي للمشروع.
+          </p>
+          <p class="mb-2" data-i18n="syrian_why_p2">
+            فريقنا يتابع معك باللغة العربية، ويشرح لك كل ما يتعلق بعقود البيع، الطابو، والقوانين الخاصة بتملك الأجانب في تركيا،
+            بما يضمن أن تكون خطواتك مدروسة وآمنة.
+          </p>
+          <p class="mb-0" data-i18n="syrian_why_p3">
+            يمكنك دائماً طلب مكالمة فيديو لمشاهدة موقع المشروع أو التحدث مع المهندس المسؤول مباشرة.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS + FAQ -->
+<section class="section-wrapper">
+  <div class="container section-inner">
+    <div class="row g-4">
+      <div class="col-lg-5 reveal-on-scroll">
+        <div class="section-label" data-i18n="testi_label">آراء عملائنا</div>
+        <h2 class="section-title" data-i18n="testi_title">ماذا يقول من تعامل معنا؟</h2>
+        <p class="section-subtitle" data-i18n="testi_subtitle">
+          جزء من ثقتنا يأتي من تجارب عملائنا الذين اختاروا تاموروفا كمشرف أساسي على مشاريعهم
+          السكنية والاستثمارية.
+        </p>
+
+        <div class="testimonial-slider">
+          <div class="testimonial-slide active">
+            <div class="testimonial-card tilt-card">
+              <div class="testimonial-quote" data-i18n="testi1_quote">
+                "كانت عملية الشراء والمتابعة عن بعد أوضح مما توقعت، وكل خطوة كانت موثقة
+                بصور وتقارير من موقع المشروع."
+              </div>
+              <div class="testimonial-name" data-i18n="testi1_name">أحمد – سوريا</div>
+              <div class="testimonial-role" data-i18n="testi1_role">مستثمر في شقة ضمن مجمع سكني</div>
+              <div class="testimonial-rating mt-1">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card tilt-card">
+              <div class="testimonial-quote" data-i18n="testi2_quote">
+                "الفريق الهندسي تابع معنا كل تفاصيل الإنشاء، من المخطط إلى التسليم،
+                وكانت استجابتهم سريعة وواضحة."
+              </div>
+              <div class="testimonial-name" data-i18n="testi2_name">ليلى – السعودية</div>
+              <div class="testimonial-role" data-i18n="testi2_role">عميلة تملكت في مشروع فلل</div>
+              <div class="testimonial-rating mt-1">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card tilt-card">
+              <div class="testimonial-quote" data-i18n="testi3_quote">
+                "الوضوح في العقود والالتزام بالمواعيد جعلنا نكمل الاستثمار معهم في مشروع ثانٍ."
+              </div>
+              <div class="testimonial-name" data-i18n="testi3_name">عائلة من أوروبا</div>
+              <div class="testimonial-role" data-i18n="testi3_role">مستثمرون في مشروع ساحلي</div>
+              <div class="testimonial-rating mt-1">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-dots mt-3">
+            <button class="testimonial-dot active" data-index="0"></button>
+            <button class="testimonial-dot" data-index="1"></button>
+            <button class="testimonial-dot" data-index="2"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7 reveal-on-scroll">
+        <div class="faq-section">
+          <div class="section-label" data-i18n="faq_label">الأسئلة الشائعة</div>
+          <h2 class="section-title text-light" data-i18n="faq_title">أسئلة متكررة من عملائنا السوريين</h2>
+          <div class="accordion mt-3" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faq1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" data-i18n="faq_q1">
+                  هل يمكنني متابعة المشروع وأنا داخل سوريا؟
+                </button>
+              </h2>
+              <div id="faqCollapse1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" data-i18n="faq_a1">
+                  نعم، نوفر لك تقارير دورية وصور وفيديو من موقع المشروع، بالإضافة إلى اجتماعات أونلاين
+                  مع فريقنا لشرح كل خطوة من خطوات التنفيذ والتسليم.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faq2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" data-i18n="faq_q2">
+                  ما هي أقل ميزانية ممكنة للاستثمار أو التملك؟
+                </button>
+              </h2>
+              <div id="faqCollapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" data-i18n="faq_a2">
+                  الميزانية تختلف حسب المدينة ونوع المشروع (جاهز/قيد الإنشاء). تواصل معنا لنقترح عليك
+                  مشاريع حقيقية تناسب إمكانية الدفع لديك، سواء دفعة واحدة أو عبر أقساط متفق عليها.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faq3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" data-i18n="faq_q3">
+                  كيف أضمن حقوقي القانونية في تركيا؟
+                </button>
+              </h2>
+              <div id="faqCollapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" data-i18n="faq_a3">
+                  جميع العقود تتم ضمن إطار القانون التركي، وبالتعاون مع محامين معتمدين عند الحاجة.
+                  ويتم توضيح كل بنود العقد ورسوم الطابو والضرائب قبل التوقيع.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faq4">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" data-i18n="faq_q4">
+                  هل يمكنكم المساعدة بعد استلام الشقة؟
+                </button>
+              </h2>
+              <div id="faqCollapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" data-i18n="faq_a4">
+                  نعم، يمكننا مساعدتك في تجهيز الشقة (ديكور/أثاث) أو إعادة تأجيرها عبر شركائنا المحليين،
+                  حسب ما يتم الاتفاق عليه مسبقاً.
+                </div>
+              </div>
+            </div>
+          </div> <!-- accordion -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section-wrapper section-construction-light">
+  <div class="container section-inner">
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-5 reveal-on-scroll">
+        <div class="section-label" data-i18n="contact_label">اتصل بنا</div>
+        <h2 class="section-title" data-i18n="contact_title">دعنا نبدأ من مكالمة تعارف بسيطة</h2>
+        <p class="section-subtitle" data-i18n="contact_subtitle">
+          املأ النموذج أو تواصل معنا مباشرة عبر الهاتف أو الواتساب،
+          وسيقوم فريقنا بالتواصل معك في أقرب وقت لتقديم استشارة مجانية.
+        </p>
+
+        <div class="contact-card tilt-card mb-3">
+          <!-- شارة مسؤول الاتصال -->
+          <div class="contact-person-badge">
+            <div class="contact-person-avatar">
+              <!-- ضع هنا رابط صورة المسؤول لاحقاً -->
+              <img src="https://i.ibb.co/Fbtdp9Zh/kuteybe.jpg" alt="Contact person">
+            </div>
+            <span class="contact-person-text" data-i18n="contact_person_text">
+              مسؤول الاتصال: kuteybe TAMUR
+            </span>
+          </div>
+
+          <h6 class="fw-bold mb-3" data-i18n="contact_box_title">معلومات التواصل</h6>
+          <ul class="contact-info-list">
+            <li>
+              <i class="bi bi-geo-alt"></i>
+              <span data-i18n="contact_address">دوغوش محلسي، فتح جاديسي 241/A، قراطني – قونيا، تركيا</span>
+            </li>
+            <li>
+              <i class="bi bi-phone"></i>
+              <span data-i18n="contact_mobile">موبايل: 05457623576</span>
+            </li>
+            <li>
+              <i class="bi bi-telephone"></i>
+              <span data-i18n="contact_phone">الهاتف: 0 332 355 32 20</span>
+            </li>
+
+            <li>
+              <i class="bi bi-envelope"></i>
+              <span data-i18n="contact_email">البريد الإلكتروني: info@tamurova.com.tr</span>
+            </li>
+          </ul>
+          <a href="https://wa.me/905457623576" class="btn btn-success w-100 mt-3" target="_blank" data-i18n-html="contact_whatsapp_btn">
+            <i class="bi bi-whatsapp"></i> راسلنا على واتساب
+          </a>
+        </div>
+
+      </div>
+
+      <div class="col-lg-7 reveal-on-scroll">
+        <div class="row g-3">
+          <div class="col-12">
+            <div class="contact-card tilt-card">
+              <form>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" data-i18n="form_name_label">الاسم الكامل</label>
+                    <input type="text" class="form-control" placeholder="اكتب اسمك هنا" data-i18n-placeholder="form_name_placeholder" />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" data-i18n="form_phone_label">رقم الهاتف / واتساب</label>
+                    <input type="text" class="form-control" placeholder="+963 أو +90" data-i18n-placeholder="form_phone_placeholder" />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" data-i18n="form_country_label">الدولة / المدينة</label>
+                    <input type="text" class="form-control" placeholder="مثال: سوريا – دمشق" data-i18n-placeholder="form_country_placeholder" />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" data-i18n="form_email_label">البريد الإلكتروني (اختياري)</label>
+                    <input type="email" class="form-control" placeholder="you@example.com" data-i18n-placeholder="form_email_placeholder" />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" data-i18n="form_goal_label">الهدف</label>
+                    <select class="form-select" id="formGoalSelect">
+                      <option data-i18n="form_goal_opt1">سكن عائلي</option>
+                      <option data-i18n="form_goal_opt2">استثمار وتأجير</option>
+                      <option data-i18n="form_goal_opt3">تملك للحصول على إقامة/جنسية</option>
+                      <option data-i18n="form_goal_opt4">أحتاج استشارة عامة</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" data-i18n="form_budget_label">الميزانية التقريبية</label>
+                    <select class="form-select" id="formBudgetSelect">
+                      <option data-i18n="form_budget_opt1">أقل من 75 ألف دولار</option>
+                      <option data-i18n="form_budget_opt2">بين 75 – 150 ألف دولار</option>
+                      <option data-i18n="form_budget_opt3">أكثر من 150 ألف دولار</option>
+                      <option data-i18n="form_budget_opt4">غير محددة / أريد استشارة</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" data-i18n="form_message_label">رسالتك</label>
+                    <textarea class="form-control" rows="4" placeholder="اكتب أي تفاصيل إضافية تهمّك..." data-i18n-placeholder="form_message_placeholder"></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-warning w-100 orangbg" data-i18n="form_submit">
+                      إرسال الطلب
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="map-embed">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3069.252902837146!2d32.524!3d37.875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDUyJzMwLjAiTiAzMsKwMzEnMjYuMCJF!5e0!3m2!1sar!2str!4v0000000000000"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <div data-i18n="footer_left">
+        © 2010–2025 تاموروفا للإنشاءات والهندسة – جميع الحقوق محفوظة.
+      </div>
+      <div data-i18n="footer_right">
+        النسخة العربية – موجهة للعملاء في سوريا والدول العربية.
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="backToTop" aria-label="العودة للأعلى">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
