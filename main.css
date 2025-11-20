@@ -13,6 +13,32 @@
     scroll-behavior: smooth;
   }
 
+  /* الخط الافتراضي للجميع – يمكنك إبقاءه كما هو أو تعديله */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* عربي: لو أردت تثبيت خط جميل وواضح */
+html[lang="ar"] body {
+  font-family: "Cairo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* تركي وإنجليزي: خط Poppins الحديث */
+html[lang="tr"] body,
+html[lang="en"] body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* تأكيد على العناوين لتظهر أنيقة أكثر في TR/EN */
+html[lang="tr"] h1, html[lang="tr"] h2, html[lang="tr"] h3,
+html[lang="tr"] h4, html[lang="tr"] h5, html[lang="tr"] h6,
+html[lang="en"] h1, html[lang="en"] h2, html[lang="en"] h3,
+html[lang="en"] h4, html[lang="en"] h5, html[lang="en"] h6 {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+
   body {
     font-family: "Tajawal", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     background:
@@ -313,7 +339,7 @@
   }
   .hero-title {
     font-size: clamp(2.4rem, 5vw, 3.4rem);
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.15;
     margin-bottom: 1rem;
     color: var(--color-dark);
@@ -1052,7 +1078,7 @@
   }
 
 
-  @media (max-width: 767.98px) {
+  @media (max-width: 991.98px) {
     .hero-card {
       margin-top: 1.8rem;
     }
@@ -1075,9 +1101,20 @@
       align-items: center;
       text-align: center;
     }
+    .navbar-custom .btn-lang-toggle {
+      display: inline-flex !important;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    /* تأكد أن الحاوية لا تكون مخفية */
+    .navbar-custom .lang-menu {
+      right: 0;
+      left: auto;
+    }
   }
 
 .eng{
   width: 600px;
   height: 400px;
-}
+} 
